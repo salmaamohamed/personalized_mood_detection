@@ -1,0 +1,38 @@
+{
+    {
+        "question": "After a stressful day, what usually helps you feel better?",
+        "options": [
+            "Talking to people",
+            "Spending time alone",
+            "Doing activities",
+            "Sleeping/resting"
+        ]
+    },
+    {
+        "question": "How easy is it for you to describe your feelings?",
+        "options": [
+            "Very easy",
+            "Sometimes difficult",
+            "Very difficult"
+        ]
+    },
+    {
+    "question": "How often do you feel overwhelmed during the week?",
+    "options": [
+        "Rarely",
+        "Sometimes",
+        "Often",
+        "Almost always"
+    ]
+    },
+    {
+    "question": "How is your sleep usually?",
+    "options": [
+        "Good",
+        "Average",
+        "Poor",
+        "Irregular"
+    ]
+    }
+
+}

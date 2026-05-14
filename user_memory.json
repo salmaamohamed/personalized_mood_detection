@@ -1,0 +1,59 @@
+{
+  "history": [
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "happy",
+      "confidence": 0.95
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "happy",
+      "confidence": 1.0
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.9
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.9
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.9
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "happy",
+      "confidence": 1.0
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "happy",
+      "confidence": 1.0
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "happy",
+      "confidence": 1.0
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.9
+    },
+    {
+      "session_id": "6a04afe063aff002fa52ec7d",
+      "mood": "neutral",
+      "confidence": 0.9
+    }
+  ]
+}
