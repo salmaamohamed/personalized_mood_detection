@@ -1,34 +1,31 @@
-import google.generativeai as genai
-import json
 from dotenv import load_dotenv
 import os
+from google import genai
+from google.genai import types
+import json
 
 
 load_dotenv()
 key_token = os.getenv('GEMINI_API_KEY')
 
+client = genai.Client(api_key=key_token)
 
-genai.configure(api_key=key_token)
-model = genai.GenerativeModel(
-    "gemini-3.1-flash-lite-preview",   
-    generation_config={
-        "temperature": 0.4
-    }
-)
 
-def call_gemini(prompt):
-    response = model.generate_content(prompt)
+def call_gemini(prompt, temperature=0.5):
 
-    try:
-        cleaned = response.text.strip()
-        if cleaned.startswith("```json"):
-            cleaned = cleaned.replace("```json", "").replace("```", "").strip()
+    response = client.models.generate_content(
+        model="gemini-3.1-flash-lite-preview",
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            temperature=temperature
+        )
+    )
 
-        return json.loads(cleaned)
+    cleaned = response.text.strip()
 
-    except Exception as e:
-        return {
-            "mood": "neutral",
-            "reason": f"Parsing error: {str(e)}",
-            "confidence": 0.5
-        }
+    if cleaned.startswith("```json"):
+        cleaned = cleaned.replace("```json", "")
+        cleaned = cleaned.replace("```", "")
+        cleaned = cleaned.strip()
+
+    return json.loads(cleaned)

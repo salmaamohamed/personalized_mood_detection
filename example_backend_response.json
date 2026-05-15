@@ -1,41 +1,33 @@
 {
   "status": 200,
-  "results": 1,
-  "data": [
-    {
-      "_id": "6a04afe063aff002fa52ec7d",
-      "answers": [
-        {
-            "questionId": "q1",
-            "question": "How are you feeling about your energy levels today?",
-            "answer": "Steady and calm"
-        },
-        {
-            "questionId": "q2",
-            "question": "How did you sleep last night?",
-            "answer": "Still tired"
-        },
-        {
-            "questionId": "q3",
-            "question": "How would you describe your current stress level?",
-            "answer": "Okay"
-        },
-        {
-            "questionId": "q4",
-            "question": "How is your ability to focus on tasks right now?",
-            "answer": "Average"
-        },
-        {
-            "questionId": "q5",
-            "question": "Do you feel like connecting with others today?",
-            "answer": "Prefer some space"
-        }
-      ],
-      "overallMood": "neutral",
-      "aiAnalysis": "You seem calm today.",
-      "generatedQuestions": [],
-      "sessionType": "initial",
-      "createdAt": "2026-05-13T17:07:44.951Z"
-    }
-  ]
+  "data": {
+    "userId": "69de38a0e6a8889e3d4d1e1f",
+    "answers": [
+      {
+        "questionId": "q1",
+        "question": "How would you describe your overall mood today?",
+        "answer": "Mostly low"
+      },
+      {
+        "questionId": "q2",
+        "question": "How has your energy felt today?",
+        "answer": "Drained or tired"
+      },
+      {
+        "questionId": "q3",
+        "question": "How overwhelmed have you felt recently?",
+        "answer": "Very overwhelmed"
+      },
+      {
+        "questionId": "q4",
+        "question": "How easy has it been to focus on things today?",
+        "answer": "A little distracted"
+      },
+      {
+        "questionId": "q5",
+        "question": "How do you feel about interacting with others today?",
+        "answer": "I prefer being alone"
+      }
+    ]
+  }
 }
